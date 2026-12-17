@@ -39,9 +39,9 @@
     "@staticforge/checker": "workspace:*",
     "@staticforge/core": "workspace:*",
     "@staticforge/server": "workspace:*",
-    "chokidar": "^6.0.0"
+    "chokidar": "^6.0.1"
   },
   "devDependencies": {
-    "playwright-core": "^1.64.1"
+    "playwright-core": "^1.66.0"
   }
 }
