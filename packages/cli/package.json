@@ -50,7 +50,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "@staticforge/aws": "workspace:*",
     "@staticforge/azure": "workspace:*",
     "@staticforge/build": "workspace:*",
@@ -61,11 +61,11 @@
     "@staticforge/firebase": "workspace:*",
     "@staticforge/iac": "workspace:*",
     "@staticforge/provider-api": "workspace:*",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
+    "@modelcontextprotocol/client": "^2.5.0",
     "ajv": "^8.20.0",
     "yaml": "^2.9.1"
   }
